@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "weekday": [
+    {"start": "06:00", "end": "07:00", "icon": "sunrise"},
+    {"start": "07:00", "end": "09:30", "icon": "bike"},
+    {"start": "09:30", "end": "11:30", "icon": "plan"},
+    {"start": "11:30", "end": "13:30", "icon": "bowl"},
+    {"start": "13:30", "end": "16:00", "icon": "laptop"},
+    {"start": "16:00", "end": "19:30", "icon": "home"},
+    {"start": "19:30", "end": "22:00", "icon": "lamp"},
+    {"start": "22:00", "end": "06:00", "icon": "moon", "rest": true}
+  ],
+  "weekend": [
+    {"start": "06:00", "end": "08:30", "icon": "sunrise"},
+    {"start": "08:30", "end": "10:00", "icon": "coffee"},
+    {"start": "10:00", "end": "12:30", "icon": "sun"},
+    {"start": "12:30", "end": "15:00", "icon": "pack"},
+    {"start": "15:00", "end": "20:00", "icon": "chair"},
+    {"start": "20:00", "end": "23:00", "icon": "stars"},
+    {"start": "23:00", "end": "06:00", "icon": "moon", "rest": true}
+  ],
+  "vacation": [
+    {"start": "sunrise", "end": "10:00", "icon": "sunrise"},
+    {"start": "10:00", "end": "sunset", "icon": "sun"},
+    {"start": "sunset", "end": "23:00", "icon": "stars"},
+    {"start": "23:00", "end": "sunrise", "icon": "moon", "rest": true}
+  ]
+}

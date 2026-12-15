@@ -1,0 +1,54 @@
+{
+  "name": "waking-dial",
+  "author": "Nimish Gåtam",
+  "version": "1.0.0",
+  "keywords": [
+    "pebble-app"
+  ],
+  "private": true,
+  "dependencies": {},
+  "pebble": {
+    "displayName": "Waking Dial",
+    "uuid": "283c12a1-fe21-49be-ba95-141fb863d680",
+    "sdkVersion": "3",
+    "manifestVersion": 2,
+    "enableMultiJS": false,
+    "targetPlatforms": [
+      "emery"
+    ],
+    "watchapp": {
+      "watchface": true
+    },
+    "capabilities": [
+      "health",
+      "configurable"
+    ],
+    "messageKeys": {
+      "AgendaSnapshot": 10000,
+      "DisplaySettings": 10001,
+      "WeatherSnapshot": 10002,
+      "RefreshFeeds": 10003
+    },
+    "usesPermissions": [
+      {
+        "name": "Calendar",
+        "reason": "To show events from your Pebble calendars on the watchface.",
+        "required": false
+      },
+      {
+        "name": "Location",
+        "reason": "To show weather for your first Pebble weather location.",
+        "required": false
+      },
+      {
+        "name": "Health",
+        "reason": "To show recent heart rate and its trend on the watchface.",
+        "required": false
+      }
+    ],
+    "resources": {
+      "media": []
+    }
+  },
+  "license": "MIT"
+}
